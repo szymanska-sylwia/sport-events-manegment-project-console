@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="DAL/DAL.csproj" Id="a7082a14-a6a0-45c8-8d88-e736cb4d27f4" />
+  <Project Path="Model/Model.csproj" Id="7bf5a7c8-1c40-4971-ac33-7da6991e185f" />
+  <Project Path="Services/Services.csproj" Id="97c11570-55f2-4e02-b66b-b52370e80314" />
   <Project Path="sport-events-manegment-project/sport-events-manegment-project.csproj" />
 </Solution>

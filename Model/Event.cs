@@ -25,11 +25,11 @@ namespace sport_events_manegment_project.Model
             _maxParticipants = maxParticipants;
         }
 
-        public int Id { get { return _id; } set { _id = Id; } }
-        public string? Name { get { return _name; } set { _name = Name; } }
-        public DateTime Date { get { return _date; } set { _date = Date; } }
-        public string? Location { get { return _location; } set { _location = Location; } }
-        public int DisciplineId { get { return _disciplineId; } set { _disciplineId = DisciplineId; } }
-        public int MaxParticipants { get { return _maxParticipants; } set { _maxParticipants = MaxParticipants; } }
+        public int Id { get { return _id; } set { _id = value; } }
+        public string? Name { get { return _name; } set { _name = value; } }
+        public DateTime Date { get { return _date; } set { _date = value; } }
+        public string? Location { get { return _location; } set { _location = value; } }
+        public int DisciplineId { get { return _disciplineId; } set { _disciplineId = value; } }
+        public int MaxParticipants { get { return _maxParticipants; } set { _maxParticipants = value; } }
     }
 }

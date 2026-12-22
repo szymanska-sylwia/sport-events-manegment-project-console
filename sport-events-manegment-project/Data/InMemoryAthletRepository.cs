@@ -1,6 +1,8 @@
-﻿using sport_events_manegment_project.Model;
+﻿using sport_events_manegment_project.Exceptions;
+using sport_events_manegment_project.Model;
 using System;
 using System.Collections.Generic;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 
 namespace sport_events_manegment_project.Data
@@ -16,13 +18,32 @@ namespace sport_events_manegment_project.Data
 
         public List<Athlete> GetAll()
         {
-            return athlets;
+            return new List<Athlete>(athlets);
         }
 
         public Athlete FindById(int id)
         {
-            //todo napisać kod
+            foreach(Athlete athlet in athlets)
+            {
+                if(athlet.Id == id)
+                {
+                    return athlet;
+                }
+            }
             return null;
+        }
+
+        public bool RemoveById(int id)
+        {
+            Athlete athlete = FindById(id);
+
+            if (athlete == null)
+            {
+                return false;
+            }
+
+            athlets.Remove(athlete);
+            return true;
         }
     }
 }

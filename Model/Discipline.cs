@@ -18,8 +18,8 @@ namespace sport_events_manegment_project.Model
         }
 
 
-        public int Id { get { return _id; } set { _id = Id; } }
-        public string? Name { get { return _name; }set { _name = Name; } }
+        public int Id { get { return _id; } set { _id = value; } }
+        public string? Name { get { return _name; }set { _name = value; } }
 
 
     }

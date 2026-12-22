@@ -23,11 +23,13 @@ namespace sport_events_manegment_project.Model
             _email = email;
         }
 
-        public int Id { get { return _id; } set { _id = Id; } }
-        public string? FirstName { get { return _firstName; } set { _firstName = FirstName; } }
-        public string? LastName { get { return _lastName; } set { _lastName = LastName; } }
-        public DateTime DateOfBirth { get { return _dateOfBirth; } set { _dateOfBirth = DateOfBirth; } }
-        public string? Email { get { return _email; } set { _email = Email; } }
+        public int Id { get { return _id; } set { _id = value; } }
+        public string? FirstName { get { return _firstName; } set { _firstName = value; } }
+        public string? LastName { get { return _lastName; } set { _lastName = value; } }
+        public DateTime DateOfBirth { get { return _dateOfBirth; } set { _dateOfBirth = value; } }
+        public string? Email { get { return _email; } set { _email = value; } }
+
+
 
     }
 }

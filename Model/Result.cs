@@ -24,11 +24,11 @@ namespace sport_events_manegment_project.Model
             _points = points;
         }
 
-        public int Id { get { return _id; } set { _id = Id; } }
-        public int RegistrationId { get { return _registrationId; } set { _registrationId = RegistrationId; } }
-        public string? ResultType { get { return _resultType; } set { _resultType = ResultType; } }
-        public TimeSpan? Time { get { return _time; } set { _time = Time; } }
-        public double? DistaneMeters { get { return _distaneMeters; } set { _distaneMeters = DistaneMeters; } }
-        public int? Points { get { return _points; } set { _points = Points; } }
+        public int Id { get { return _id; } set { _id = value; } }
+        public int RegistrationId { get { return _registrationId; } set { _registrationId = value; } }
+        public string? ResultType { get { return _resultType; } set { _resultType = value; } }
+        public TimeSpan? Time { get { return _time; } set { _time = value; } }
+        public double? DistaneMeters { get { return _distaneMeters; } set { _distaneMeters = value; } }
+        public int? Points { get { return _points; } set { _points = value; } }
     }
 }

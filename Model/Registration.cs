@@ -20,10 +20,10 @@ namespace sport_events_manegment_project.Model
             _registeredAt = registeredAt;
         }
 
-        public int Id { get { return _id; } set { _id = Id; } }
-        public int EventId { get { return _eventId; } set { _eventId = EventId; } }
-        public int AthleteId { get { return _athleteId; } set { _athleteId = AthleteId; } }
-        public DateTime RegisteredAt { get { return _registeredAt; } set { _registeredAt = RegisteredAt; } }
+        public int Id { get { return _id; } set { _id = value; } }
+        public int EventId { get { return _eventId; } set { _eventId = value; } }
+        public int AthleteId { get { return _athleteId; } set { _athleteId = value; } }
+        public DateTime RegisteredAt { get { return _registeredAt; } set { _registeredAt = value; } }
 
     }
 }
