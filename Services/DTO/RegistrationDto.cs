@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace sport_events_manegment_project.DTO
+namespace sport_events_manegment_project.Services.DTO
 {
-    internal class RegistrationDTO
+    public class RegistrationDto
     {
         private int _eventId;
         private int _athleteId;

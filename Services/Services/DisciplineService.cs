@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace sport_events_manegment_project.Service
+namespace sport_events_manegment_project.Services
 {
-    internal class DyscyplineService
+    public class DisciplineService
     {
     }
 }

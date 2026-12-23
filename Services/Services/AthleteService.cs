@@ -1,14 +1,13 @@
-﻿using sport_events_manegment_project.DTO;
-using sport_events_manegment_project.Model;
+﻿using sport_events_manegment_project.Model.Entities;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace sport_events_manegment_project.Service
+namespace sport_events_manegment_project.Services
 {
-    internal class AthleteService
+    public class AthleteService
     {
-        public Athlete AddAthlete(AthleteDTO athleteDTO)
+        public Athlete AddAthlete(AthleteService athleteService)
         {
             Console.WriteLine("Dodaje zawodnika");
             return null;

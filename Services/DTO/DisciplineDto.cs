@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace sport_events_manegment_project.DTO
+namespace sport_events_manegment_project.Services.DTO
 {
-    internal class DisciplineDTO
+    public class DisciplineDto
     {
         private string? _name;
         public string? Name { get; set; }

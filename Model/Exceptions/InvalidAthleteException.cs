@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace sport_events_manegment_project.Exceptions
+namespace sport_events_manegment_project.Model.Exceptions
 {
-    internal class InvalidAthleteException : Exception
+    public class InvalidAthleteException : Exception
     {
         public InvalidAthleteException(string message) : base(message) { }
     }
