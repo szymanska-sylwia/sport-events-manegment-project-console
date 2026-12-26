@@ -11,6 +11,6 @@ namespace sport_events_manegment_project.Model.Entities
         public string Location { get; set; } = string.Empty;
         public int DisciplineId { get; set; }
         public int MaxParticipants { get; set; }
-        public bool IsFinished => Date < DateTime.Now;
+        public bool IsFinished => Date.Date < DateTime.Today;
     }
 }

@@ -9,6 +9,6 @@ namespace sport_events_manegment_project.DAL.Interfaces
     {
         Task<int> CountForEventAsync(int eventId);
         Task<bool> ExistsAsync(int eventId, int athleteId);
-
+        Task<bool> AnyForAthleteAsync(int athleteId);
     }
 }

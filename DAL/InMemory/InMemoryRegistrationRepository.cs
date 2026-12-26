@@ -13,5 +13,7 @@ namespace sport_events_manegment_project.DAL.InMemory
          Task.FromResult(Items.Count(r => r.EventId == eventId));
         public Task<bool> ExistsAsync(int eventId, int athleteId) =>
         Task.FromResult(Items.Any(r => r.EventId == eventId && r.AthleteId == athleteId));
+        public Task<bool> AnyForAthleteAsync(int athleteId) =>
+        Task.FromResult(Items.Any(r => r.AthleteId == athleteId));
     }
 }

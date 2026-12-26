@@ -6,5 +6,5 @@ using System.Text;
 
 namespace sport_events_manegment_project.DAL.InMemory
 {
-    public class InMemoryEventRepository : InMemoryRepository<SportEvent> { }
+    public class InMemorySportEventRepository : InMemoryRepository<SportEvent> { }
 }
